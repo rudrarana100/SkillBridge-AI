@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f7fb;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 30px;
+  background: #1a73e8;
+  color: white;
+}
+
+.nav a {
+  color: white;
+  margin-left: 16px;
+  text-decoration: none;
+}
+
+.page {
+  max-width: 900px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+  width: 100%;
+  min-height: 180px;
+  margin-top: 15px;
+  padding: 12px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+}
+
+.roadmap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.roadmap-card {
+  background: #f9fbff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.roadmap-card h3 {
+  margin-top: 0;
+  color: #1a73e8;
+}
